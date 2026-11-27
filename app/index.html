@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Hunter — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with 31 real deals, each checked against its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Deal Hunter <span class="amber">— Black Friday 2026</span></h1>
+    <p>Real deals, checked today. Every price below was read on 27 November 2026 from the store or deals source named on the card — never guessed, never last year's price.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+  <p class="checked-line" id="checked-line"></p>
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search deals, stores, categories…" aria-label="Search deals">
+    <select id="category" aria-label="Filter by category"></select>
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="discount" aria-label="Filter by minimum discount">
+      <option value="">Any discount</option>
+      <option value="50">50% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="15">15% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Best discount first</option>
+      <option value="saving">Biggest saving first</option>
+      <option value="price-asc">Lowest price first</option>
+      <option value="price-desc">Highest price first</option>
+    </select>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <div id="detail" hidden></div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>How these deals were checked.</strong> Each deal lists the store, the sale price, the usual price, the discount and the time its price was checked, plus the source that showed the price. The verdict badge comes from the discount alone: 50%+ is “Best price yet”, 30–49% “Strong price”, 15–29% “Solid saving”, under 15% “Routine sale”. Prices move during Black Friday — always check the store page before you buy. Deal Hunter is an independent finder and is not affiliated with any store named here.</p>
+  </div>
+</footer>
+</body>
+</html>
